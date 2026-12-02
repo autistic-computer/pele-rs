@@ -21,4 +21,12 @@ version: 0.1.0<br>
 
 <br clear="left">
 
-<a href="https://autistic.computer"><kbd> /{&gt; autistic.computer </kbd></a>
+pele turns Mermaid text into static SVG, in Rust.
+
+- It is a port of Pele.
+- It needs no JavaScript engine, DOM or browser.
+- It draws flowcharts, sequence, class, state, entity relationship and gantt diagrams, pie charts and quadrant charts.
+- `pele::supports` says whether a source is one of those. Any other diagram returns an `unsupported-diagram` error.
+- `PORT_STATUS.json` lists what is ported and what is not.
+
+<a href="https://autistic.computer"><kbd> /{&gt; autistic.computer </kbd></a>
